@@ -89,3 +89,7 @@ Without retraining, the same model handles conditions outside its training range
 | 0.25 s signal | **9.65** | 13.57 | 18.80 |
 | 4 s signal | **1.46** | 2.11 | 3.02 |
 | 16-microphone circular array | **1.41** | 2.02 | 1.51 |
+
+## License
+
+Released under the MIT License, see [LICENSE](LICENSE).
