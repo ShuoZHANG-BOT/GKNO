@@ -4,6 +4,8 @@ Core implementation of the Geometry-Kernel Neural Operator (GKNO) for **array-ag
 source localization**. One trained model estimates the azimuths of one or two talkers with planar microphone
 arrays of any size and layout, including layouts it has never seen.
 
+![Overview of GKNO](assets/overview.png)
+
 GKNO treats localization as operator learning. A recording and the microphone coordinates are mapped to a
 direction field on the azimuth circle. The known physics, i.e. the far-field propagation delay, is placed in
 a parameter-free kernel that phase-aligns every microphone pair to every query direction. Everything that is
